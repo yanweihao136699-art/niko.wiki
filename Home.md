@@ -6,13 +6,4 @@
 To do the term we need.
 
 In c
-`#include <iostream>
-
-int main(){
-    int b = 0;    
-    int *a = &b;
-    for(int i = 0; i < 10; i++)
-    {
-        *a++;
-    }
-}`
+`#include <iostream>`
