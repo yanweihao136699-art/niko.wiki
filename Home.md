@@ -6,8 +6,7 @@
 To do the term we need.
 
 In c
-`
-#include <iostream>
+`#include <iostream>
 
 int main(){
     int b = 0;    
@@ -16,5 +15,4 @@ int main(){
     {
         *a++;
     }
-}
-`
+}`
