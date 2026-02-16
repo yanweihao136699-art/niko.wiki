@@ -4,3 +4,10 @@
 ### Tank Trouble
 
 To do the term we need.
+```
+#include <iostream>
+int main()
+{
+    int a = 0;
+}
+```
