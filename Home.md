@@ -4,5 +4,3 @@
 ### Tank Trouble
 
 To do the term we need.
-
-![Example](https://github.com/user-attachments/assets/bfe80e33-e6e0-4fdf-9d4a-c53906b165f3)
