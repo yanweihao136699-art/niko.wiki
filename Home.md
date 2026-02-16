@@ -6,4 +6,7 @@
 To do the term we need.
 
 In c
+
 `#include <iostream>`
+``
+`int main()`
